@@ -146,8 +146,6 @@ export const budgets = [
   "₹10,000 – ₹25,000",
   "₹25,000 – ₹60,000",
   "₹60,000+",
-  "USD $99 – $400",
-  "USD $400 – $1,500+",
 ];
 
 export const finalCta = {

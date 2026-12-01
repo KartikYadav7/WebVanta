@@ -24,20 +24,20 @@ export default function ServiceDetail({ s, compact = false }) {
         <p className="mb-6 font-display text-[1.15rem] italic">{s.quip}</p>
         <dl className="grid grid-cols-2 gap-4 text-sm">
           <div>
-            <dt className="section-tag mb-1">Timeline</dt>
+            <dt className="mb-1 section-tag">Timeline</dt>
             <dd className="font-semibold">{s.timeline}</dd>
           </div>
-          <div>
-            <dt className="section-tag mb-1">Starts from</dt>
+          {/* <div>
+            <dt className="mb-1 section-tag">Starts from</dt>
             <dd className="font-semibold">
               ₹{s.from.inr.toLocaleString("en-IN")} / ${s.from.usd}
             </dd>
-          </div>
+          </div> */}
         </dl>
         <div className="flex flex-wrap gap-3 mt-8">
-          <Button href={waLink(`Hello Webvanta, I'd like a quote for: ${s.title}.`)} external>
-            Get quote →
-          </Button>
+         <Button href={`/contact?service=${encodeURIComponent(s.id)}`}>
+    Get quote →
+  </Button>
           {compact && (
             <Button href={`/services/${s.id}`} variant="secondary">
               Full brief →
@@ -101,7 +101,7 @@ export default function ServiceDetail({ s, compact = false }) {
         {compact && (
           <p className="text-sm text-muted">
             Need the long version?{" "}
-            <Link href={`/services/${s.id}`} className="font-semibold text-ink underline underline-offset-4">
+            <Link href={`/services/${s.id}`} className="font-semibold underline text-ink underline-offset-4">
               Open the full {s.title} brief
             </Link>
             .

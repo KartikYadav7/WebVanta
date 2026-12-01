@@ -19,11 +19,12 @@ export const siteConfig = {
     // linkedin: "https://www.linkedin.com/company/...", // add the real URL, then render it in Footer
   },
   nav: [
-    { label: "Services", href: "/#services" },
-    { label: "Work", href: "/#work" },
-    { label: "Reviews", href: "/#reviews" },
-    { label: "Pricing", href: "/#pricing" },
-    { label: "Team", href: "/#team" },
-    { label: "FAQ", href: "/#faq" },
+    { label: "Services", href: "/services" },
+    { label: "Work", href: "/work" },
+    { label: "Reviews", href: "/reviews" },
+    // { label: "Pricing", href: "/pricing" },
+    // { label: "Team", href: "/team" },
+    { label: "Contact", href: "/contact" },
+    // { label: "FAQ", href: "/faq" },
   ],
 };

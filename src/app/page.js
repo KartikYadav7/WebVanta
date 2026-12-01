@@ -45,14 +45,14 @@ export default function HomePage() {
         <Marquee variant="text" items={clientMarquee} label="Clients and tools" />
         <Services />
         <Bundle />
-        <Quiz />
+        {/* <Quiz /> */}
         <Work />
         <Versus />
         <Workflow />
         <CodeLab />
         <Why />
-        <Team />
-        <Packages />
+        {/* <Team />
+        <Packages /> */}
         <Testimonials />
         <Desk />
         <TechStack />

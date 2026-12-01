@@ -23,7 +23,6 @@ export default function Footer() {
             <h3 className={h}>Pages</h3>
             <ul className="flex flex-col gap-2">
               {siteConfig.nav.map((l) => <li key={l.href}><Link href={l.href} className={a}>{l.label}</Link></li>)}
-              <li><Link href="/#contact" className={a}>Contact</Link></li>
             </ul>
           </div>
           <div>
@@ -43,7 +42,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6 text-muted">
+        <div className="flex flex-wrap items-center justify-between gap-4 pt-6 mt-12 border-t border-line text-muted">
           <p>© {new Date().getFullYear()} Webvanta. All rights reserved.</p>
           <p>{siteConfig.hours}</p>
         </div>

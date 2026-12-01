@@ -13,7 +13,7 @@ export const services = [
     blurb: "Hand-coded React & Next.js sites with SEO-first markup. No page-builder bloat.",
     quip: "Plot twist: it loads before your chai cools.",
     scope: ["Corporate sites & web apps", "Semantic, SEO-ready markup", "Full source code handover"],
-    from: { inr: 9999, usd: 129 },
+    // from: { inr: 9999, usd: 129 },
     timeline: "2–5 weeks",
     idealFor: ["Founders replacing a 2014 template", "Clinics and consultancies that need trust on first glance", "Teams who want the Git repo, not a locked CMS"],
     outcomes: ["Sub-second first paint on typical broadband", "Crawlable pages ready for Search Console", "You own every file at handover"],
